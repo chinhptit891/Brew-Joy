@@ -1,0 +1,66 @@
+name: homayangi
+description: "MT_Brew Joy - Aplicatif penciri minuman"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10
+  shared_preferences: ^2.3.0
+  image_picker: ^1.1.2
+  provider: ^6.1.2
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/ic.png"
+  adaptive_icon_background: "#FF7A45"
+  adaptive_icon_foreground: "assets/ic.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    # App icons / UI glyphs (SVG) + per-screen raster photos (PNG)
+    - assets/images/
+    - assets/images/onboarding/
+    - assets/images/home/
+    - assets/images/recipes/
+    - assets/images/detail/
+    - assets/images/log/
+    - assets/images/journal/
+    # Bundled recipe data (index + per-recipe detail JSON)
+    - assets/data/
+    - assets/data/recipes_details/
+    # Localization strings
+    - assets/i18n/
+
+  # Fonts — Be Vietnam Pro (UI) + Plus Jakarta Sans (dates)
+  fonts:
+    - family: BeVietnamPro
+      fonts:
+        - asset: assets/fonts/bevietnam.ttf
+          weight: 400
+        - asset: assets/fonts/bevietnam-500.ttf
+          weight: 500
+        - asset: assets/fonts/bevietnam-600.ttf
+          weight: 600
+        - asset: assets/fonts/bevietnam-700.ttf
+          weight: 700
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/jakarta.ttf
